@@ -34,6 +34,8 @@ In this package, you need to download the dataset and use the provided scripts t
 ## Datasets
 We provide data processing scripts to process the data. The dataset processing scripts can be found in the folder `data_preprocess`.
 
+The split files used in the paper are available on Hugging Face: [xcwangpsu/FedMEKI](https://huggingface.co/datasets/xcwangpsu/FedMEKI). Each task is provided as instruction-style JSON with path variables such as `${PTBXL_ROOT}` in place of raw images and signals; fill them with the `prepare_data.sh` script in that repository. The MIMIC-III tasks (mortality and sepsis prediction) can be rebuilt from your own credentialed copy with `mimic/export_mimic_tasks.py`.
+
 Please note, all the datasets are governed by the corresponding license of their owners. 
 
 
